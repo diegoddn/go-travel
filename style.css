@@ -58,8 +58,7 @@ button {
 }
 
 hr {
-  margin-top: 50px;
-  margin-bottom: 50px;
+  margin: 30px 0;
   border: 1px solid #eeeeee;
 }
 
@@ -87,7 +86,10 @@ td {
 }
 
 footer {
+  padding: 25px;
+}
+
+footer > p {
   text-align: center;
   color: gray;
-  margin-bottom: 20px;
 }
